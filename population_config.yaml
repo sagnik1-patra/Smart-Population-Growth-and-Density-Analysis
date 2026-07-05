@@ -1,0 +1,19 @@
+project: Smart Population Growth and Density Analysis
+author: Sagnik Patra
+dataset_path: C:\Users\NXTWAVE\Downloads\Smart Population Growth and Density Analysis\Table_2A_State_Uts.csv
+output_directory: C:\Users\NXTWAVE\Downloads\Smart Population Growth and Density Analysis
+best_model: Linear Regression
+features:
+- Population 2011
+- Decadal Population Growth Rate - 2001-2011
+- Population Density (per sq.km) - 2011
+target: Resource_Pressure_Index
+files_created:
+  pkl: population_best_model.pkl
+  h5: population_dl_model.h5
+  dl_scaler: population_dl_scaler.pkl
+  json: population_results.json
+  yaml: population_config.yaml
+  result_csv: result_metrics.csv
+  prediction_csv: prediction_results.csv
+  processed_csv: processed_population_data.csv

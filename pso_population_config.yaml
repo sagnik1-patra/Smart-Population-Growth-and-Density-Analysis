@@ -1,0 +1,27 @@
+project: Smart Population Growth and Density Analysis
+author: Sagnik Patra
+algorithm: PSO Optimized Random Forest
+dataset_path: C:\Users\NXTWAVE\Downloads\Smart Population Growth and Density Analysis\Table_2A_State_Uts.csv
+output_directory: C:\Users\NXTWAVE\Downloads\Smart Population Growth and Density Analysis
+best_model: Linear Regression
+best_pso_parameters:
+  n_estimators: 50
+  max_depth: 5
+  min_samples_split: 4
+  min_samples_leaf: 1
+best_pso_score: 0.3893169670305233
+features:
+- Population 2011
+- Decadal Population Growth Rate - 2001-2011
+- Population Density (per sq.km) - 2011
+target: Resource_Pressure_Index
+files_created:
+  pkl: pso_population_best_model.pkl
+  h5: pso_population_dl_model.h5
+  dl_scaler: pso_population_dl_scaler.pkl
+  json: pso_population_results.json
+  yaml: pso_population_config.yaml
+  result_csv: pso_result_metrics.csv
+  prediction_csv: pso_prediction_results.csv
+  processed_csv: pso_processed_population_data.csv
+  convergence_csv: pso_convergence_results.csv

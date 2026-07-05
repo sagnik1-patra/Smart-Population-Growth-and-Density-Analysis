@@ -1,0 +1,6 @@
+{
+    "project_name": "Smart Population Growth and Density Analysis",
+    "algorithm": "AIS Optimized Random Forest",
+    "best_model": "Linear Regression",
+    "best_ais_parameters": {
+        "n_estimators": 

@@ -1,0 +1,27 @@
+project: Smart Population Growth and Density Analysis
+author: Sagnik Patra
+algorithm: CSA Optimized Random Forest
+dataset_path: C:\Users\NXTWAVE\Downloads\Smart Population Growth and Density Analysis\Table_2A_State_Uts.csv
+output_directory: C:\Users\NXTWAVE\Downloads\Smart Population Growth and Density Analysis
+best_model: Linear Regression
+best_csa_parameters:
+  n_estimators: 150
+  max_depth: 10
+  min_samples_split: 2
+  min_samples_leaf: 1
+best_csa_score: 0.415907399639442
+features:
+- Population 2011
+- Decadal Population Growth Rate - 2001-2011
+- Population Density (per sq.km) - 2011
+target: Resource_Pressure_Index
+files_created:
+  pkl: csa_population_best_model.pkl
+  h5: csa_population_dl_model.h5
+  dl_scaler: csa_population_dl_scaler.pkl
+  json: csa_population_results.json
+  yaml: csa_population_config.yaml
+  result_csv: csa_result_metrics.csv
+  prediction_csv: csa_prediction_results.csv
+  processed_csv: csa_processed_population_data.csv
+  convergence_csv: csa_convergence_results.csv

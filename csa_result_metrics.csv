@@ -1,0 +1,6 @@
+Model,R2_Score,Accuracy_Percentage,MAE,MSE,RMSE
+Linear Regression,1.0,100.0,0.0,0.0,0.0
+Decision Tree,-0.455279,-45.53,6.936295,91.603476,9.57097
+Random Forest,0.396735,39.67,4.684669,37.972895,6.162215
+Gradient Boosting,-0.067764,-6.78,5.560201,67.211103,8.198238
+CSA Random Forest,0.415907,41.59,4.6531,36.766091,6.063505

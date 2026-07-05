@@ -1,0 +1,60 @@
+{
+    "project_name": "Smart Population Growth and Density Analysis",
+    "algorithm": "PSO Optimized Random Forest",
+    "best_model": "Linear Regression",
+    "best_pso_parameters": {
+        "n_estimators": 50,
+        "max_depth": 5,
+        "min_samples_split": 4,
+        "min_samples_leaf": 1
+    },
+    "best_pso_score": 0.3893169670305233,
+    "features": [
+        "Population 2011",
+        "Decadal Population Growth Rate - 2001-2011",
+        "Population Density (per sq.km) - 2011"
+    ],
+    "target": "Resource_Pressure_Index",
+    "results": [
+        {
+            "Model": "Linear Regression",
+            "R2_Score": 1.0,
+            "Accuracy_Percentage": 100.0,
+            "MAE": 0.0,
+            "MSE": 0.0,
+            "RMSE": 0.0
+        },
+        {
+            "Model": "Decision Tree",
+            "R2_Score": -0.455279,
+            "Accuracy_Percentage": -45.53,
+            "MAE": 6.936295,
+            "MSE": 91.603476,
+            "RMSE": 9.57097
+        },
+        {
+            "Model": "Random Forest",
+            "R2_Score": 0.396735,
+            "Accuracy_Percentage": 39.67,
+            "MAE": 4.684669,
+            "MSE": 37.972895,
+            "RMSE": 6.162215
+        },
+        {
+            "Model": "Gradient Boosting",
+            "R2_Score": -0.067764,
+            "Accuracy_Percentage": -6.78,
+            "MAE": 5.560201,
+            "MSE": 67.211103,
+            "RMSE": 8.198238
+        },
+        {
+            "Model": "PSO Random Forest",
+            "R2_Score": 0.389317,
+            "Accuracy_Percentage": 38.93,
+            "MAE": 4.955899,
+            "MSE": 38.439843,
+            "RMSE": 6.199987
+        }
+    ]
+}
